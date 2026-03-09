@@ -1,12 +1,12 @@
-# JavaFX Morse code translator app
+# Java Swing Morse code translator app
 
-A simple desktop Morse code translator application built using JavaFX.
+A simple desktop Morse code translator application built using Swing.
 
 ## Features 
-  - Enter text using TextaArea
+  - Enter text using TextArea
   - Convert letters into Morse code
   - Instant translation
 
 ## Technologies
   - Java
-  - JavaFX
+  - Swing
